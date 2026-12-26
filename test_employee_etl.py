@@ -1,7 +1,4 @@
-from employee_etl import (
-    remove_duplicates,
-    validate_employee_ids
-)
+from employee_etl import remove_duplicates, validate_employee_ids
 
 
 def test_remove_duplicates():
