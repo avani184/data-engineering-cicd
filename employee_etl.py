@@ -6,7 +6,7 @@ def validate_employee_ids(employee_ids):
     valid_ids = []
 
     for emp_id in employee_ids:
-        if isinstance(emp_id, int) and emp_id > 0:
+        if isinstance(emp_id, int):
             valid_ids.append(emp_id)
 
     return valid_ids
